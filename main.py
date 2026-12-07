@@ -26,7 +26,7 @@ from telegram.ext import (
 )
 
 # ===================== CONFIG =====================
-BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9277555121:AAGb_d0b6Wwp2rLaQfbWLp99ZhpmCNhHM2k").strip()
 MAX_URLS_PER_BATCH = int(os.getenv("MAX_URLS_PER_BATCH", "3000"))
 REQUEST_TIMEOUT = int(os.getenv("REQUEST_TIMEOUT", "8"))
 MAX_REDIRECTS = 5
